@@ -30,11 +30,17 @@
       </a>
       <div class="nav-right">
         <nav class="nav-links" aria-label="Principale">
+          <a href="#app">Aperçu</a>
           <a href="#what">Présentation</a>
           <a href="#how">Comment ça marche</a>
           <a href="#why">Pourquoi</a>
+          <a href="#open">Open source</a>
           <a href="#privacy">Confidentialité</a>
         </nav>
+        <a class="gh-link" href="https://github.com/Hayatuk/hayatuk-app" target="_blank" rel="noopener" aria-label="Hayatuk sur GitHub">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          <span>GitHub</span>
+        </a>
         <div class="lang-switch" aria-label="Langue">
           <a href="index.html" lang="en">EN</a>
           <a href="fr.html" class="active" lang="fr">FR</a>
@@ -52,6 +58,28 @@
         <div class="cta-row">
           <a class="btn" href="#get">Obtenir l’application</a>
           <a class="btn secondary" href="#how">Voir comment ça marche</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="app" class="alt">
+      <div class="wrap" style="text-align:center;">
+        <h2>Découvrez Hayatuk en action</h2>
+        <p class="section-intro" style="margin-left:auto;margin-right:auto;">Une carte en temps réel des demandes proches, et un formulaire qui se remplit en quelques secondes.</p>
+        <div class="shots">
+          <div class="shot">
+            <span class="phone"><img src="assets/fr/map_fr.webp" alt="Écran carte de Hayatuk montrant les demandes de sang à proximité" width="250" height="561" loading="lazy" /></span>
+            <h3>Les demandes près de vous</h3>
+            <p>Ouvrez la carte en temps réel pour voir qui a besoin de sang autour de vous.</p>
+          </div>
+          <div class="shot">
+            <span class="phone"><img src="assets/fr/request_fr.webp" alt="Formulaire de demande de sang de Hayatuk avec groupe sanguin, unités et contact" width="250" height="561" loading="lazy" /></span>
+            <h3>Demandez de l’aide en quelques secondes</h3>
+            <p>Choisissez un groupe sanguin, indiquez le nombre d’unités et atteignez aussitôt les donneurs proches.</p>
+          </div>
+        </div>
+        <div class="cta-row" style="margin-top:40px;">
+          <a class="btn" href="#get">Obtenir l’application</a>
         </div>
       </div>
     </section>
@@ -89,6 +117,26 @@
       </div>
     </section>
 
+    <section id="open" class="opensource">
+      <div class="wrap">
+        <span class="license-badge">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+          Sous licence GPL-3.0
+        </span>
+        <h2>Libre et open source</h2>
+        <p class="section-intro">Hayatuk est développé au grand jour. Chacun peut lire le code, vérifier exactement comment les données sont traitées et aider à l’améliorer — car un outil auquel on confie quelque chose d’aussi important ne doit rien avoir à cacher.</p>
+        <div class="grid">
+          <div class="card"><h3>Inspectez le code</h3><p>Chaque ligne est publique. Constatez vous-même comment la localisation et les coordonnées sont gérées — aucun traceur caché, aucune surprise.</p></div>
+          <div class="card"><h3>Contribuez</h3><p>Développeurs, traducteurs, designers et testeurs sont les bienvenus. Ouvrez une issue ou une pull request pour aider à sauver plus de vies.</p></div>
+          <div class="card"><h3>Propriété de la communauté</h3><p>Sous licence GPL-3.0, Hayatuk reste gratuit et appartient à la communauté qui le construit et s’appuie sur lui.</p></div>
+        </div>
+        <div class="cta-row" style="margin-top:32px;">
+          <a class="btn" href="https://github.com/Hayatuk/hayatuk-app" target="_blank" rel="noopener">Voir l’application sur GitHub</a>
+          <a class="btn secondary" href="https://github.com/Hayatuk" target="_blank" rel="noopener">Découvrir nos projets</a>
+        </div>
+      </div>
+    </section>
+
     <section id="privacy" class="alt">
       <div class="wrap">
         <h2>Confidentialité dès la conception</h2>
@@ -121,6 +169,7 @@
         <a href="privacy.html">Confidentialité</a>
         <a href="terms.html">Conditions d’utilisation</a>
         <a href="account-deletion.html">Supprimer votre compte</a>
+        <a href="https://github.com/Hayatuk/hayatuk-app" target="_blank" rel="noopener">Code source</a>
         <a href="https://social.hayatuk.org" target="_blank" rel="noopener">Suivez-nous</a>
         <a href="mailto:contact@hayatuk.org">Contact</a>
       </div>

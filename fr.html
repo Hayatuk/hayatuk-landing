@@ -182,6 +182,13 @@
     </div>
   </footer>
 
-  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    document.querySelectorAll('.lang-switch a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        try { localStorage.setItem('hayatuk_lang', a.getAttribute('lang')); } catch (e) {}
+      });
+    });
+  </script>
 </body>
 </html>

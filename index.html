@@ -3,6 +3,26 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <script>
+    // Send visitors to their language on first load; respect a manual choice.
+    (function () {
+      try {
+        var pick = localStorage.getItem('hayatuk_lang');
+        if (!pick) {
+          var langs = navigator.languages || [navigator.language || 'en'];
+          pick = 'en';
+          for (var i = 0; i < langs.length; i++) {
+            var l = langs[i].toLowerCase();
+            if (l.indexOf('ar') === 0) { pick = 'ar'; break; }
+            if (l.indexOf('fr') === 0) { pick = 'fr'; break; }
+            if (l.indexOf('en') === 0) { pick = 'en'; break; }
+          }
+        }
+        if (pick === 'fr') { location.replace('fr.html'); }
+        else if (pick === 'ar') { location.replace('ar.html'); }
+      } catch (e) {}
+    })();
+  </script>
   <title>Hayatuk — Connecting blood donors with nearby requests</title>
   <meta name="description" content="Hayatuk connects blood donors with people who need blood nearby — quickly, simply, and privately. Find requests around you, donate, and help save lives." />
   <meta name="theme-color" content="#e8562f" />
@@ -182,6 +202,13 @@
     </div>
   </footer>
 
-  <script>document.getElementById('yr').textContent = new Date().getFullYear();</script>
+  <script>
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    document.querySelectorAll('.lang-switch a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        try { localStorage.setItem('hayatuk_lang', a.getAttribute('lang')); } catch (e) {}
+      });
+    });
+  </script>
 </body>
 </html>

@@ -1,0 +1,223 @@
+---
+pagination:
+  data: langs
+  size: 1
+  alias: lang
+permalink: "{{ lang.permalink }}"
+eleventyExcludeFromCollections: true
+---
+{%- set gh %}<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>{% endset -%}
+<!DOCTYPE html>
+<html lang="{{ lang.code }}"{% if lang.dir == 'rtl' %} dir="rtl"{% endif %}>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+{%- if lang.code == 'en' %}
+  <script>
+  {% raw %}
+    // Send visitors to their language on first load; respect a manual choice.
+    (function () {
+      try {
+        var pick = localStorage.getItem('hayatuk_lang');
+        if (!pick) {
+          var langs = navigator.languages || [navigator.language || 'en'];
+          pick = 'en';
+          for (var i = 0; i < langs.length; i++) {
+            var l = langs[i].toLowerCase();
+            if (l.indexOf('ar') === 0) { pick = 'ar'; break; }
+            if (l.indexOf('fr') === 0) { pick = 'fr'; break; }
+            if (l.indexOf('en') === 0) { pick = 'en'; break; }
+          }
+        }
+        if (pick === 'fr') { location.replace('/fr/'); }
+        else if (pick === 'ar') { location.replace('/ar/'); }
+      } catch (e) {}
+    })();
+  {% endraw %}
+  </script>
+{%- endif %}
+  <title>{{ lang.t.meta.title }}</title>
+  <meta name="description" content="{{ lang.t.meta.description }}" />
+  <meta name="theme-color" content="{{ site.themeColor }}" />
+  <link rel="icon" href="/logo.png" type="image/png" />
+{%- for l in langs %}
+  <link rel="alternate" hreflang="{{ l.code }}" href="{{ site.domain }}{{ l.url }}" />
+{%- endfor %}
+  <meta property="og:title" content="{{ lang.t.meta.ogTitle }}" />
+  <meta property="og:description" content="{{ lang.t.meta.ogDescription }}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="{{ site.domain }}{{ lang.url }}" />
+  <meta property="og:image" content="{{ site.domain }}/logo.png" />
+  <meta property="og:image:width" content="512" />
+  <meta property="og:image:height" content="512" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:image" content="{{ site.domain }}/logo.png" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">
+        <img class="logo" src="/logo.png" alt="{{ lang.t.nav.logoAlt }}" width="30" height="30" />
+        {{ lang.t.brand }}
+      </a>
+      <div class="nav-right">
+        <nav class="nav-links" aria-label="{{ lang.t.nav.primaryLabel }}">
+          <a href="#app">{{ lang.t.nav.app }}</a>
+          <a href="#what">{{ lang.t.nav.what }}</a>
+          <a href="#how">{{ lang.t.nav.how }}</a>
+          <a href="#why">{{ lang.t.nav.why }}</a>
+          <a href="#open">{{ lang.t.nav.open }}</a>
+          <a href="#privacy">{{ lang.t.nav.privacy }}</a>
+        </nav>
+        <a class="gh-link" href="{{ site.githubApp }}" target="_blank" rel="noopener" aria-label="{{ lang.t.nav.githubAria }}">
+          {{ gh | safe }}
+          <span>GitHub</span>
+        </a>
+        <div class="lang-switch" aria-label="{{ lang.t.nav.langLabel }}">
+{%- for l in langs %}
+          <a href="{{ l.url }}"{% if l.code == lang.code %} class="active"{% endif %} lang="{{ l.code }}">{{ l.short }}</a>
+{%- endfor %}
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="wrap">
+        <h1>{{ lang.t.hero.title | safe }}</h1>
+        <p class="lead">{{ lang.t.hero.lead }}</p>
+        <div class="cta-row">
+          <a class="btn" href="#get">{{ lang.t.hero.ctaGet }}</a>
+          <a class="btn secondary" href="#how">{{ lang.t.hero.ctaHow }}</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="app" class="alt">
+      <div class="wrap" style="text-align:center;">
+        <h2>{{ lang.t.app.heading }}</h2>
+        <p class="section-intro" style="margin-left:auto;margin-right:auto;">{{ lang.t.app.intro }}</p>
+        <div class="shots">
+          <div class="shot">
+            <span class="phone"><img src="/assets/{{ lang.code }}/map_{{ lang.code }}.webp" alt="{{ lang.t.app.mapAlt }}" width="250" height="561" loading="lazy" /></span>
+            <h3>{{ lang.t.app.mapTitle }}</h3>
+            <p>{{ lang.t.app.mapText }}</p>
+          </div>
+          <div class="shot">
+            <span class="phone"><img src="/assets/{{ lang.code }}/request_{{ lang.code }}.webp" alt="{{ lang.t.app.requestAlt }}" width="250" height="561" loading="lazy" /></span>
+            <h3>{{ lang.t.app.requestTitle }}</h3>
+            <p>{{ lang.t.app.requestText }}</p>
+          </div>
+        </div>
+        <div class="cta-row" style="margin-top:40px;">
+          <a class="btn" href="#get">{{ lang.t.app.cta }}</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="what">
+      <div class="wrap">
+        <h2>{{ lang.t.what.heading }}</h2>
+        <p class="section-intro">{{ lang.t.what.intro }}</p>
+        <div class="grid">
+{%- for c in lang.t.what.cards %}
+          <div class="card"><h3>{{ c.title }}</h3><p>{{ c.text }}</p></div>
+{%- endfor %}
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="alt">
+      <div class="wrap">
+        <h2>{{ lang.t.how.heading }}</h2>
+        <p class="section-intro">{{ lang.t.how.intro }}</p>
+        <div class="grid">
+{%- for s in lang.t.how.steps %}
+          <div class="card"><span class="num">{{ loop.index }}</span><h3>{{ s.title }}</h3><p>{{ s.text }}</p></div>
+{%- endfor %}
+        </div>
+      </div>
+    </section>
+
+    <section id="why" class="why">
+      <div class="wrap">
+        <h2>{{ lang.t.why.heading }}</h2>
+{%- for p in lang.t.why.paragraphs %}
+        <p>{{ p }}</p>
+{%- endfor %}
+      </div>
+    </section>
+
+    <section id="open" class="opensource">
+      <div class="wrap">
+        <span class="license-badge">
+          {{ gh | safe }}
+          {{ lang.t.open.badge }}
+        </span>
+        <h2>{{ lang.t.open.heading }}</h2>
+        <p class="section-intro">{{ lang.t.open.intro }}</p>
+        <div class="grid">
+{%- for c in lang.t.open.cards %}
+          <div class="card"><h3>{{ c.title }}</h3><p>{{ c.text }}</p></div>
+{%- endfor %}
+        </div>
+        <div class="cta-row" style="margin-top:32px;">
+          <a class="btn" href="{{ site.githubApp }}" target="_blank" rel="noopener">{{ lang.t.open.ctaPrimary }}</a>
+          <a class="btn secondary" href="{{ site.githubOrg }}" target="_blank" rel="noopener">{{ lang.t.open.ctaSecondary }}</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="privacy" class="alt">
+      <div class="wrap">
+        <h2>{{ lang.t.privacy.heading }}</h2>
+        <p class="section-intro">{{ lang.t.privacy.intro }}</p>
+        <ul class="privacy-list">
+{%- for item in lang.t.privacy.items %}
+          <li>{{ item }}</li>
+{%- endfor %}
+        </ul>
+        <p style="margin-top:28px;"><a href="/privacy.html">{{ lang.t.privacy.link }}</a></p>
+      </div>
+    </section>
+
+    <section id="get" style="text-align:center;">
+      <div class="wrap">
+        <h2>{{ lang.t.get.heading }}</h2>
+        <p class="section-intro" style="margin-left:auto;margin-right:auto;">{{ lang.t.get.intro }}</p>
+        <div class="cta-row">
+          <a class="btn" href="{{ site.playStore }}">{{ lang.t.get.cta }}</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-links">
+        <a href="/privacy.html">{{ lang.t.footer.privacy }}</a>
+        <a href="/terms.html">{{ lang.t.footer.terms }}</a>
+        <a href="/account-deletion.html">{{ lang.t.footer.delete }}</a>
+        <a href="{{ site.githubApp }}" target="_blank" rel="noopener">{{ lang.t.footer.source }}</a>
+        <a href="{{ site.social }}" target="_blank" rel="noopener">{{ lang.t.footer.follow }}</a>
+        <a href="mailto:{{ site.email }}">{{ lang.t.footer.contact }}</a>
+      </div>
+      <p class="disclaimer">{{ lang.t.footer.disclaimer }}</p>
+      <p>© <span id="yr">2026</span> {{ lang.t.footer.copyright }}</p>
+    </div>
+  </footer>
+
+  <script>
+  {% raw %}
+    document.getElementById('yr').textContent = new Date().getFullYear();
+    document.querySelectorAll('.lang-switch a').forEach(function (a) {
+      a.addEventListener('click', function () {
+        try { localStorage.setItem('hayatuk_lang', a.getAttribute('lang')); } catch (e) {}
+      });
+    });
+  {% endraw %}
+  </script>
+</body>
+</html>

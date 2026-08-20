@@ -11,33 +11,26 @@
     "primaryLabel": "Primary",
     "langLabel": "Language",
     "githubAria": "Hayatuk on GitHub",
-    "app": "App",
-    "what": "What it is",
     "how": "How it works",
-    "why": "Why",
     "open": "Open source",
     "privacy": "Privacy"
   },
   "hero": {
+    "eyebrow": "Community blood donation",
     "title": "When <span class=\"accent\">every minute counts</span>, donors are near.",
     "lead": "Hayatuk connects blood donors with people who need blood nearby — quickly, simply, and privately.",
-    "ctaGet": "Get the app",
-    "ctaHow": "See how it works"
-  },
-  "app": {
-    "heading": "See Hayatuk in action",
-    "intro": "A live map of nearby requests, and a request form that takes only seconds to fill.",
+    "iosSoon": "Coming soon on iOS",
+    "chipOpen": "Free & open source · GPL-3.0",
+    "chipLangs": "English · Français · العربية",
+    "chipNoAds": "No ads, no trackers",
     "mapAlt": "Hayatuk map screen showing nearby blood requests",
-    "mapTitle": "Requests near you",
-    "mapText": "Open the live map to see who needs blood in your area.",
-    "requestAlt": "Hayatuk request blood form with blood type, units and contact fields",
-    "requestTitle": "Ask for help in seconds",
-    "requestText": "Pick a blood type, set the units needed, and reach nearby donors right away.",
-    "cta": "Get the app"
+    "notifTitle": "Blood request nearby",
+    "notifBody": "O− · 2 units · 1.2 km away"
   },
   "what": {
-    "heading": "What is Hayatuk?",
-    "intro": "Hayatuk (“your life”) is a free mobile app that brings blood donors and people in need together in their local community. When someone needs blood, nearby donors with the right blood type are notified — so help can arrive when it matters most.",
+    "eyebrow": "What it is",
+    "heading": "Your community, on call",
+    "intro": "Hayatuk (“your life”) is a free mobile app that brings blood donors and people in need together in their local community.",
     "cards": [
       { "title": "For donors", "text": "See active blood requests around you on a live map and respond to the ones you can help with." },
       { "title": "For those in need", "text": "Post a request when you or a loved one needs blood, and reach willing donors nearby." },
@@ -45,49 +38,41 @@
     ]
   },
   "how": {
-    "heading": "How it works",
-    "intro": "From request to donation in a few simple steps.",
+    "eyebrow": "How it works",
+    "heading": "From request to donation in a few simple steps",
     "steps": [
       { "title": "Discover nearby requests", "text": "Open the map to see blood requests around you, or get notified when your blood type is needed." },
-      { "title": "Accept a request", "text": "Choose a request you can help with. You and the requester then get each other’s contact to coordinate." },
+      { "title": "Accept a request", "text": "Choose a request you can help with. You and the requester then get each other’s contact details to coordinate." },
       { "title": "Donate", "text": "Meet at the agreed location and donate. Mark it done in the app when finished." },
       { "title": "Or ask for help", "text": "Need blood? Post a request and connect with willing donors near you." }
     ]
   },
-  "why": {
-    "heading": "Why we built Hayatuk",
-    "paragraphs": [
-      "Blood can’t be manufactured — it can only come from donors. Yet too often, patients and families are left searching their personal networks at the worst possible moment, hoping to find a compatible donor in time. We believe no one should have to wait for blood when willing donors are nearby.",
-      "Hayatuk turns local goodwill into timely action: a simple, trustworthy way for communities to give blood to the people around them. Every donor who joins makes the network stronger — and brings someone’s loved one closer to the help they need."
-    ]
-  },
-  "open": {
-    "badge": "GPL-3.0 licensed",
-    "heading": "Free and open source",
-    "intro": "Hayatuk is built in the open. Anyone can read the code, verify exactly how data is handled, and help make it better — because a tool people trust with something this important should have nothing to hide.",
-    "cards": [
-      { "title": "Inspect the code", "text": "Every line is public. See for yourself how location and contact details are handled — no hidden trackers, no surprises." },
-      { "title": "Contribute", "text": "Developers, translators, designers, and testers are all welcome. Open an issue or a pull request to help save more lives." },
-      { "title": "Community-owned", "text": "Licensed under GPL-3.0, Hayatuk stays free and belongs to the community that builds and relies on it." }
-    ],
-    "ctaPrimary": "View the app on GitHub",
-    "ctaSecondary": "Explore our projects"
+  "quote": {
+    "text": "“No one should have to wait for blood when willing donors are nearby.”",
+    "support": "Blood can’t be manufactured — it can only come from donors. Every donor who joins makes the network stronger, and brings someone’s loved one closer to the help they need."
   },
   "privacy": {
-    "heading": "Privacy by design",
-    "intro": "Helping others should never cost you your privacy. Hayatuk is built to share as little as possible.",
+    "eyebrow": "Privacy by design",
+    "heading": "Ask for help in seconds. Keep your privacy.",
+    "intro": "Pick a blood type, set the units needed, and reach nearby donors right away — sharing as little as possible.",
+    "requestAlt": "Hayatuk request blood form with blood type, units and contact fields",
     "items": [
       "Your exact location never leaves your device — only an approximate area is used to find nearby requests.",
       "Your phone number is shared only after you accept a request, so you can coordinate the donation.",
       "You control your availability — turn donor mode on or off anytime.",
-      "You can delete your account and your data at any time, right from the app.",
-      "No ads and no third-party advertising trackers."
+      "You can delete your account and your data at any time, right from the app."
     ],
     "link": "Read our full Privacy notice →"
   },
+  "open": {
+    "heading": "Free and open source, under GPL-3.0",
+    "text": "Every line is public — see for yourself how location and contact details are handled, and help make Hayatuk better.",
+    "ctaPrimary": "View on GitHub",
+    "ctaSecondary": "Contribute"
+  },
   "get": {
-    "heading": "Get Hayatuk",
-    "intro": "Available on Android, in English, French, and Arabic.",
+    "heading": "Be someone’s lifeline.",
+    "intro": "Free on Android, in English, French, and Arabic. Coming soon on iOS.",
     "cta": "Download on Google Play"
   },
   "footer": {

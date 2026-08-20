@@ -7,6 +7,8 @@ permalink: "{{ lang.permalink }}"
 eleventyExcludeFromCollections: true
 ---
 {%- set gh %}<svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>{% endset -%}
+{%- set icoDrop %}<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.7c3.5 4.2 6.3 7.6 6.3 11a6.3 6.3 0 1 1-12.6 0c0-3.4 2.8-6.8 6.3-11z"/></svg>{% endset -%}
+{%- set icoCheck %}<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="#fdeae3" stroke="none"/><path d="M8 12.3l2.6 2.6L16.4 9"/></svg>{% endset -%}
 <!DOCTYPE html>
 <html lang="{{ lang.code }}"{% if lang.dir == 'rtl' %} dir="rtl"{% endif %}>
 <head>
@@ -53,6 +55,9 @@ eleventyExcludeFromCollections: true
   <meta property="og:image:height" content="512" />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:image" content="{{ site.domain }}/logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&display=swap" />
   <link rel="stylesheet" href="/styles.css" />
 </head>
 <body>
@@ -64,10 +69,7 @@ eleventyExcludeFromCollections: true
       </a>
       <div class="nav-right">
         <nav class="nav-links" aria-label="{{ lang.t.nav.primaryLabel }}">
-          <a href="#app">{{ lang.t.nav.app }}</a>
-          <a href="#what">{{ lang.t.nav.what }}</a>
           <a href="#how">{{ lang.t.nav.how }}</a>
-          <a href="#why">{{ lang.t.nav.why }}</a>
           <a href="#open">{{ lang.t.nav.open }}</a>
           <a href="#privacy">{{ lang.t.nav.privacy }}</a>
         </nav>
@@ -86,110 +88,152 @@ eleventyExcludeFromCollections: true
 
   <main id="top">
     <section class="hero">
-      <div class="wrap">
-        <h1>{{ lang.t.hero.title | safe }}</h1>
-        <p class="lead">{{ lang.t.hero.lead }}</p>
-        <div class="cta-row">
-          <a class="btn" href="#get">{{ lang.t.hero.ctaGet }}</a>
-          <a class="btn secondary" href="#how">{{ lang.t.hero.ctaHow }}</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="app" class="alt">
-      <div class="wrap" style="text-align:center;">
-        <h2>{{ lang.t.app.heading }}</h2>
-        <p class="section-intro" style="margin-left:auto;margin-right:auto;">{{ lang.t.app.intro }}</p>
-        <div class="shots">
-          <div class="shot">
-            <span class="phone"><img src="/assets/{{ lang.code }}/map_{{ lang.code }}.webp" alt="{{ lang.t.app.mapAlt }}" width="250" height="561" loading="lazy" /></span>
-            <h3>{{ lang.t.app.mapTitle }}</h3>
-            <p>{{ lang.t.app.mapText }}</p>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow-chip">{{ icoDrop | safe }}{{ lang.t.hero.eyebrow }}</span>
+          <h1>{{ lang.t.hero.title | safe }}</h1>
+          <p class="lead">{{ lang.t.hero.lead }}</p>
+          <div class="cta-row">
+            <a class="badge-link" href="{{ site.playStore }}"><img class="play-badge" src="/assets/{{ lang.code }}/google-play_{{ lang.code }}.png" alt="{{ lang.t.get.cta }}" width="646" height="250" /></a>
+            <span class="ios-soon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>
+              {{ lang.t.hero.iosSoon }}
+            </span>
           </div>
-          <div class="shot">
-            <span class="phone"><img src="/assets/{{ lang.code }}/request_{{ lang.code }}.webp" alt="{{ lang.t.app.requestAlt }}" width="250" height="561" loading="lazy" /></span>
-            <h3>{{ lang.t.app.requestTitle }}</h3>
-            <p>{{ lang.t.app.requestText }}</p>
+          <div class="trust-row">
+            <span class="trust-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 4.4-3 8.4-7 9.7C8 19.4 5 15.4 5 11V6z"/><path d="M9.2 11.8l2 2 3.6-3.9"/></svg>
+              {{ lang.t.hero.chipOpen }}
+            </span>
+            <span class="trust-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M4.5 9h15M4.5 15h15M12 3a15 15 0 0 1 0 18M12 3a15 15 0 0 0 0 18"/></svg>
+              {{ lang.t.hero.chipLangs }}
+            </span>
+            <span class="trust-chip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
+              {{ lang.t.hero.chipNoAds }}
+            </span>
           </div>
         </div>
-        <div class="cta-row" style="margin-top:40px;">
-          <a class="btn" href="#get">{{ lang.t.app.cta }}</a>
+        <div class="hero-visual">
+          <span class="hero-glow" aria-hidden="true"></span>
+          <span class="phone"><img src="/assets/{{ lang.code }}/map_{{ lang.code }}.webp" alt="{{ lang.t.hero.mapAlt }}" width="272" height="611" /></span>
+          <div class="notif-card" aria-hidden="true">
+            <span class="notif-icon">{{ icoDrop | safe }}</span>
+            <span class="notif-text">
+              <strong>{{ lang.t.hero.notifTitle }}</strong>
+              <span>{{ lang.t.hero.notifBody }}</span>
+            </span>
+          </div>
         </div>
       </div>
     </section>
 
     <section id="what">
       <div class="wrap">
-        <h2>{{ lang.t.what.heading }}</h2>
-        <p class="section-intro">{{ lang.t.what.intro }}</p>
-        <div class="grid">
-{%- for c in lang.t.what.cards %}
-          <div class="card"><h3>{{ c.title }}</h3><p>{{ c.text }}</p></div>
-{%- endfor %}
+        <div class="section-head centered">
+          <span class="eyebrow">{{ lang.t.what.eyebrow }}</span>
+          <h2>{{ lang.t.what.heading }}</h2>
+          <p class="section-intro">{{ lang.t.what.intro }}</p>
+        </div>
+        <div class="grid cards-3">
+          <div class="card">
+            <span class="icon-tile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-5.3-7-11a7 7 0 0 1 14 0c0 5.7-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
+            </span>
+            <h3>{{ lang.t.what.cards[0].title }}</h3>
+            <p>{{ lang.t.what.cards[0].text }}</p>
+          </div>
+          <div class="card">
+            <span class="icon-tile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2c3 3.6 5.4 6.5 5.4 9.4a5.4 5.4 0 1 1-10.8 0c0-2.9 2.4-5.8 5.4-9.4z"/><path d="M12 10v5M9.5 12.5h5"/></svg>
+            </span>
+            <h3>{{ lang.t.what.cards[1].title }}</h3>
+            <p>{{ lang.t.what.cards[1].text }}</p>
+          </div>
+          <div class="card">
+            <span class="icon-tile">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8.5a6 6 0 1 0-12 0c0 6-2.5 7.5-2.5 7.5h17S18 14.5 18 8.5z"/><path d="M10.2 20a2 2 0 0 0 3.6 0"/></svg>
+            </span>
+            <h3>{{ lang.t.what.cards[2].title }}</h3>
+            <p>{{ lang.t.what.cards[2].text }}</p>
+          </div>
         </div>
       </div>
     </section>
 
     <section id="how" class="alt">
       <div class="wrap">
-        <h2>{{ lang.t.how.heading }}</h2>
-        <p class="section-intro">{{ lang.t.how.intro }}</p>
-        <div class="grid">
+        <div class="section-head">
+          <span class="eyebrow">{{ lang.t.how.eyebrow }}</span>
+          <h2>{{ lang.t.how.heading }}</h2>
+        </div>
+        <div class="grid steps">
 {%- for s in lang.t.how.steps %}
-          <div class="card"><span class="num">{{ loop.index }}</span><h3>{{ s.title }}</h3><p>{{ s.text }}</p></div>
+          <div class="step">
+{%- if loop.last %}
+            <span class="num plus" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+{%- else %}
+            <span class="num">{{ loop.index }}</span>
+{%- endif %}
+            <h3>{{ s.title }}</h3>
+            <p>{{ s.text }}</p>
+          </div>
 {%- endfor %}
         </div>
       </div>
     </section>
 
-    <section id="why" class="why">
-      <div class="wrap">
-        <h2>{{ lang.t.why.heading }}</h2>
-{%- for p in lang.t.why.paragraphs %}
-        <p>{{ p }}</p>
-{%- endfor %}
+    <section class="quote-band">
+      <span class="quote-mark" aria-hidden="true">{{ icoDrop | safe }}</span>
+      <div class="wrap quote-inner">
+        <h2>{{ lang.t.quote.text }}</h2>
+        <p>{{ lang.t.quote.support }}</p>
       </div>
     </section>
 
-    <section id="open" class="opensource">
-      <div class="wrap">
-        <span class="license-badge">
-          {{ gh | safe }}
-          {{ lang.t.open.badge }}
-        </span>
-        <h2>{{ lang.t.open.heading }}</h2>
-        <p class="section-intro">{{ lang.t.open.intro }}</p>
-        <div class="grid">
-{%- for c in lang.t.open.cards %}
-          <div class="card"><h3>{{ c.title }}</h3><p>{{ c.text }}</p></div>
-{%- endfor %}
+    <section id="privacy">
+      <div class="wrap split">
+        <div class="split-visual">
+          <span class="phone"><img src="/assets/{{ lang.code }}/request_{{ lang.code }}.webp" alt="{{ lang.t.privacy.requestAlt }}" width="268" height="602" loading="lazy" /></span>
         </div>
-        <div class="cta-row" style="margin-top:32px;">
-          <a class="btn" href="{{ site.githubApp }}" target="_blank" rel="noopener">{{ lang.t.open.ctaPrimary }}</a>
-          <a class="btn secondary" href="{{ site.githubOrg }}" target="_blank" rel="noopener">{{ lang.t.open.ctaSecondary }}</a>
-        </div>
-      </div>
-    </section>
-
-    <section id="privacy" class="alt">
-      <div class="wrap">
-        <h2>{{ lang.t.privacy.heading }}</h2>
-        <p class="section-intro">{{ lang.t.privacy.intro }}</p>
-        <ul class="privacy-list">
+        <div class="split-copy">
+          <span class="eyebrow">{{ lang.t.privacy.eyebrow }}</span>
+          <h2>{{ lang.t.privacy.heading }}</h2>
+          <p class="section-intro">{{ lang.t.privacy.intro }}</p>
+          <ul class="checks">
 {%- for item in lang.t.privacy.items %}
-          <li>{{ item }}</li>
+            <li>{{ icoCheck | safe }}<span>{{ item }}</span></li>
 {%- endfor %}
-        </ul>
-        <p style="margin-top:28px;"><a href="/privacy.html">{{ lang.t.privacy.link }}</a></p>
+          </ul>
+          <p class="more-link"><a href="/privacy.html">{{ lang.t.privacy.link }}</a></p>
+        </div>
       </div>
     </section>
 
-    <section id="get" style="text-align:center;">
+    <section id="open" class="alt">
+      <div class="wrap os-band">
+        <div class="os-lead">
+          <span class="os-mark">{{ gh | safe }}</span>
+          <div>
+            <h2>{{ lang.t.open.heading }}</h2>
+            <p>{{ lang.t.open.text }}</p>
+          </div>
+        </div>
+        <div class="os-actions">
+          <a class="btn dark" href="{{ site.githubApp }}" target="_blank" rel="noopener">{{ lang.t.open.ctaPrimary }}</a>
+          <a class="btn outline" href="{{ site.githubOrg }}" target="_blank" rel="noopener">{{ lang.t.open.ctaSecondary }}</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="get" class="final-cta">
       <div class="wrap">
+        <img src="/logo.png" alt="" width="52" height="52" loading="lazy" />
         <h2>{{ lang.t.get.heading }}</h2>
-        <p class="section-intro" style="margin-left:auto;margin-right:auto;">{{ lang.t.get.intro }}</p>
+        <p class="section-intro">{{ lang.t.get.intro }}</p>
         <div class="cta-row">
-          <a class="btn" href="{{ site.playStore }}">{{ lang.t.get.cta }}</a>
+          <a class="badge-link" href="{{ site.playStore }}"><img class="play-badge" src="/assets/{{ lang.code }}/google-play_{{ lang.code }}.png" alt="{{ lang.t.get.cta }}" width="646" height="250" loading="lazy" /></a>
         </div>
       </div>
     </section>
@@ -197,16 +241,24 @@ eleventyExcludeFromCollections: true
 
   <footer>
     <div class="wrap">
-      <div class="foot-links">
-        <a href="/privacy.html">{{ lang.t.footer.privacy }}</a>
-        <a href="/terms.html">{{ lang.t.footer.terms }}</a>
-        <a href="/account-deletion.html">{{ lang.t.footer.delete }}</a>
-        <a href="{{ site.githubApp }}" target="_blank" rel="noopener">{{ lang.t.footer.source }}</a>
-        <a href="{{ site.social }}" target="_blank" rel="noopener">{{ lang.t.footer.follow }}</a>
-        <a href="mailto:{{ site.email }}">{{ lang.t.footer.contact }}</a>
+      <div class="foot-top">
+        <span class="foot-brand">
+          <img src="/logo.png" alt="" width="26" height="26" loading="lazy" />
+          {{ lang.t.brand }}
+        </span>
+        <div class="foot-links">
+          <a href="/privacy.html">{{ lang.t.footer.privacy }}</a>
+          <a href="/terms.html">{{ lang.t.footer.terms }}</a>
+          <a href="/account-deletion.html">{{ lang.t.footer.delete }}</a>
+          <a href="{{ site.githubApp }}" target="_blank" rel="noopener">{{ lang.t.footer.source }}</a>
+          <a href="{{ site.social }}" target="_blank" rel="noopener">{{ lang.t.footer.follow }}</a>
+          <a href="mailto:{{ site.email }}">{{ lang.t.footer.contact }}</a>
+        </div>
       </div>
-      <p class="disclaimer">{{ lang.t.footer.disclaimer }}</p>
-      <p>© <span id="yr">2026</span> {{ lang.t.footer.copyright }}</p>
+      <div class="foot-bottom">
+        <p class="disclaimer">{{ lang.t.footer.disclaimer }}</p>
+        <p>© <span id="yr">2026</span> {{ lang.t.footer.copyright }}</p>
+      </div>
     </div>
   </footer>
 

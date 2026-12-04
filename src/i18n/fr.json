@@ -19,7 +19,6 @@
     "eyebrow": "Don de sang communautaire",
     "title": "Quand <span class=\"accent\">chaque minute compte</span>, des donneurs sont tout près.",
     "lead": "Hayatuk met en relation les donneurs de sang et les personnes qui en ont besoin à proximité — rapidement, simplement et en toute confidentialité.",
-    "iosSoon": "Bientôt sur iOS",
     "chipOpen": "Libre et open source · GPL-3.0",
     "chipLangs": "English · Français · العربية",
     "chipNoAds": "Sans publicité, sans traceurs",
@@ -72,8 +71,13 @@
   },
   "get": {
     "heading": "Soyez la bouée de sauvetage de quelqu’un.",
-    "intro": "Gratuit sur Android, en français, anglais et arabe. Bientôt sur iOS.",
-    "cta": "Télécharger sur Google Play"
+    "intro": "Gratuit sur Android et iPhone, en français, anglais et arabe.",
+    "cta": "Télécharger sur Google Play",
+    "iosCtaSmall": "Application web",
+    "iosCta": "Utiliser sur iPhone",
+    "iosHint": "Sur iPhone, ouvrez-la dans Safari, puis touchez Partager et Sur l’écran d’accueil.",
+    "qrCaption": "Sur un ordinateur ? Scannez ce code avec l’appareil photo de votre iPhone.",
+    "qrAlt": "QR code qui ouvre Hayatuk sur iPhone"
   },
   "footer": {
     "privacy": "Confidentialité",

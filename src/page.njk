@@ -95,10 +95,10 @@ eleventyExcludeFromCollections: true
           <p class="lead">{{ lang.t.hero.lead }}</p>
           <div class="cta-row">
             <a class="badge-link" href="{{ site.playStore }}"><img class="play-badge" src="/assets/{{ lang.code }}/google-play_{{ lang.code }}.png" alt="{{ lang.t.get.cta }}" width="646" height="250" /></a>
-            <span class="ios-soon">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>
-              {{ lang.t.hero.iosSoon }}
-            </span>
+            <a class="iphone-badge" href="{{ site.webApp }}">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>
+              <span><small>{{ lang.t.get.iosCtaSmall }}</small><strong>{{ lang.t.get.iosCta }}</strong></span>
+            </a>
           </div>
           <div class="trust-row">
             <span class="trust-chip">
@@ -234,7 +234,16 @@ eleventyExcludeFromCollections: true
         <p class="section-intro">{{ lang.t.get.intro }}</p>
         <div class="cta-row">
           <a class="badge-link" href="{{ site.playStore }}"><img class="play-badge" src="/assets/{{ lang.code }}/google-play_{{ lang.code }}.png" alt="{{ lang.t.get.cta }}" width="646" height="250" loading="lazy" /></a>
+          <a class="iphone-badge" href="{{ site.webApp }}">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></svg>
+            <span><small>{{ lang.t.get.iosCtaSmall }}</small><strong>{{ lang.t.get.iosCta }}</strong></span>
+          </a>
         </div>
+        <p class="ios-hint">{{ lang.t.get.iosHint }}</p>
+        <figure class="app-qr">
+          <img src="/assets/app-qr.svg" alt="{{ lang.t.get.qrAlt }}" width="112" height="112" loading="lazy" />
+          <figcaption>{{ lang.t.get.qrCaption }}</figcaption>
+        </figure>
       </div>
     </section>
   </main>

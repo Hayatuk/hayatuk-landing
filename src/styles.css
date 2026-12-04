@@ -66,12 +66,17 @@ header {
 .cta-row { display: flex; gap: 16px; justify-content: flex-start; align-items: center; flex-wrap: wrap; }
 .badge-link { display: inline-flex; border-radius: 8px; }
 .play-badge { display: block; height: 58px; width: auto; }
-.ios-soon {
-  display: inline-flex; align-items: center; gap: 8px;
-  border: 1.5px dashed #d9c4b8; border-radius: 12px; padding: 14px 20px;
-  color: #8a7568; font-weight: 700; font-size: .9rem; white-space: nowrap;
+/* iPhone web app: a peer of the Play badge. The badge PNG has transparent
+   padding: its visible part is ~76% of its box, so match that, not the box. */
+.iphone-badge {
+  display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 14px 0 10px;
+  background: #000; color: #fff; border: 1px solid #a6a6a6; border-radius: 6px; line-height: 1.15; white-space: nowrap;
 }
-.ios-soon svg { width: 17px; height: 17px; }
+.iphone-badge:hover { text-decoration: none; background: #262626; }
+.iphone-badge svg { width: 22px; height: 22px; flex-shrink: 0; }
+.iphone-badge span { display: flex; flex-direction: column; align-items: flex-start; }
+.iphone-badge small { font-size: .62rem; font-weight: 500; color: #d6d6d6; }
+.iphone-badge strong { font-family: var(--display); font-size: .98rem; font-weight: 700; letter-spacing: -0.01em; }
 .trust-row { display: flex; align-items: center; gap: 12px 22px; flex-wrap: wrap; margin-top: 4px; }
 .trust-chip { display: inline-flex; align-items: center; gap: 7px; color: #47525c; font-size: .87rem; font-weight: 600; }
 .trust-chip svg { width: 16px; height: 16px; color: var(--orange); flex-shrink: 0; }
@@ -177,6 +182,18 @@ section h2 { font-size: clamp(1.7rem, 3vw, 2.4rem); margin: 0; letter-spacing: -
 .final-cta .section-intro { font-size: 1.1rem; }
 .final-cta .cta-row { justify-content: center; margin-top: 8px; }
 .final-cta .play-badge { height: 60px; }
+.final-cta .iphone-badge { height: 46px; }
+.ios-hint { margin: 0; max-width: 470px; color: var(--muted); font-size: .92rem; }
+/* QR for desktop visitors: scanning only makes sense from another screen */
+.app-qr { display: none; }
+@media (hover: hover) and (pointer: fine) {
+  .app-qr {
+    display: flex; align-items: center; gap: 16px; margin: 6px 0 0; padding: 12px 22px 12px 12px;
+    background: #fff; border: 1px solid var(--border); border-radius: 14px; text-align: start;
+  }
+  .app-qr img { display: block; width: 112px; height: 112px; }
+  .app-qr figcaption { max-width: 190px; color: #47525c; font-size: .9rem; font-weight: 600; line-height: 1.45; }
+}
 
 /* Footer */
 footer { background: var(--ink); color: #b9bfc6; padding: 52px 0 40px; font-size: .92rem; }

@@ -19,7 +19,6 @@
     "eyebrow": "Community blood donation",
     "title": "When <span class=\"accent\">every minute counts</span>, donors are near.",
     "lead": "Hayatuk connects blood donors with people who need blood nearby — quickly, simply, and privately.",
-    "iosSoon": "Coming soon on iOS",
     "chipOpen": "Free & open source · GPL-3.0",
     "chipLangs": "English · Français · العربية",
     "chipNoAds": "No ads, no trackers",
@@ -72,8 +71,13 @@
   },
   "get": {
     "heading": "Be someone’s lifeline.",
-    "intro": "Free on Android, in English, French, and Arabic. Coming soon on iOS.",
-    "cta": "Download on Google Play"
+    "intro": "Free on Android and iPhone, in English, French, and Arabic.",
+    "cta": "Download on Google Play",
+    "iosCtaSmall": "Web app",
+    "iosCta": "Use on iPhone",
+    "iosHint": "On iPhone, open it in Safari, then tap Share and Add to Home Screen.",
+    "qrCaption": "On a computer? Scan this with your iPhone camera.",
+    "qrAlt": "QR code that opens Hayatuk on iPhone"
   },
   "footer": {
     "privacy": "Privacy",

@@ -16,58 +16,70 @@
     "privacy": "Confidentialité"
   },
   "hero": {
-    "eyebrow": "Don de sang communautaire",
     "title": "Quand <span class=\"accent\">chaque minute compte</span>, des donneurs sont tout près.",
     "lead": "Hayatuk met en relation les donneurs de sang et les personnes qui en ont besoin à proximité — rapidement, simplement et en toute confidentialité.",
-    "chipOpen": "Libre et open source · GPL-3.0",
-    "chipLangs": "English · Français · العربية",
-    "chipNoAds": "Sans publicité, sans traceurs",
     "mapAlt": "Écran carte de Hayatuk montrant les demandes de sang à proximité",
     "notifTitle": "Demande de sang à proximité",
-    "notifBody": "O− · 2 unités · à 1,2 km"
-  },
-  "what": {
-    "eyebrow": "Présentation",
-    "heading": "Votre communauté, prête à aider",
-    "intro": "Hayatuk (« ta vie ») est une application mobile gratuite qui rassemble les donneurs de sang et les personnes dans le besoin au sein de leur communauté locale.",
-    "cards": [
-      { "title": "Pour les donneurs", "text": "Visualisez les demandes de sang autour de vous sur une carte en temps réel et répondez à celles que vous pouvez aider." },
-      { "title": "Pour ceux dans le besoin", "text": "Publiez une demande quand vous ou un proche avez besoin de sang, et atteignez les donneurs volontaires à proximité." },
-      { "title": "Mis en relation par groupe sanguin", "text": "Les notifications vont aux donneurs compatibles à proximité, pour atteindre rapidement les bonnes personnes." }
-    ]
+    "notifBody": "O− · 2 unités · à 1,2 km",
+    "note": "Gratuit et open source. Sans publicité."
   },
   "how": {
-    "eyebrow": "Comment ça marche",
-    "heading": "De la demande au don, en quelques étapes simples",
-    "steps": [
-      { "title": "Découvrez les demandes proches", "text": "Ouvrez la carte pour voir les demandes de sang autour de vous, ou soyez notifié quand votre groupe sanguin est recherché." },
-      { "title": "Acceptez une demande", "text": "Choisissez une demande que vous pouvez aider. Vous et le demandeur recevez alors vos coordonnées pour vous coordonner." },
-      { "title": "Donnez", "text": "Retrouvez-vous au lieu convenu et faites le don. Marquez-le comme terminé dans l’application." },
-      { "title": "Ou demandez de l’aide", "text": "Besoin de sang ? Publiez une demande et entrez en contact avec des donneurs proches." }
-    ]
+    "heading": "Votre communauté, prête à aider",
+    "intro": "Hayatuk (« ta vie ») est une application gratuite qui rassemble les donneurs de sang et les personnes dans le besoin au sein de leur communauté locale.",
+    "give": {
+      "title": "Si vous pouvez donner",
+      "steps": [
+        {
+          "title": "Voyez les demandes proches",
+          "text": "Ouvrez la carte, ou recevez une notification quand votre groupe sanguin est recherché près de chez vous."
+        },
+        {
+          "title": "Acceptez une demande",
+          "text": "Vous et le demandeur recevez alors les coordonnées de l’autre pour organiser le don."
+        },
+        {
+          "title": "Donnez",
+          "text": "Retrouvez-vous au lieu convenu et faites le don. Marquez-le comme terminé dans l’application."
+        }
+      ]
+    },
+    "need": {
+      "title": "Si vous avez besoin de sang",
+      "steps": [
+        {
+          "title": "Publiez une demande",
+          "text": "Choisissez le groupe sanguin, le nombre d’unités et un numéro de téléphone. Cela prend quelques secondes."
+        },
+        {
+          "title": "Les donneurs proches sont alertés",
+          "text": "Seuls les donneurs compatibles près de chez vous reçoivent l’alerte."
+        },
+        {
+          "title": "Un donneur vous contacte",
+          "text": "Quand quelqu’un accepte, vous recevez chacun les coordonnées de l’autre pour organiser le don."
+        }
+      ]
+    }
   },
   "quote": {
-    "text": "« Personne ne devrait attendre du sang alors que des donneurs volontaires sont à proximité. »",
+    "text": "Personne ne devrait attendre du sang alors que des donneurs volontaires sont à proximité.",
     "support": "Le sang ne se fabrique pas — il ne peut venir que des donneurs. Chaque donneur qui rejoint l’application renforce le réseau, et rapproche un proche de l’aide dont il a besoin."
   },
   "privacy": {
-    "eyebrow": "Confidentialité dès la conception",
-    "heading": "Demandez de l’aide en quelques secondes. Gardez votre vie privée.",
-    "intro": "Choisissez un groupe sanguin, indiquez le nombre d’unités et atteignez aussitôt les donneurs proches — en partageant le strict minimum.",
+    "heading": "Votre position exacte reste sur votre téléphone.",
+    "intro": "Pour trouver les demandes proches, Hayatuk n’utilise qu’une zone approximative d’environ 1 km. Votre position précise n’est jamais envoyée.",
     "requestAlt": "Formulaire de demande de sang de Hayatuk avec groupe sanguin, unités et contact",
     "items": [
-      "Votre position exacte ne quitte jamais votre appareil — seule une zone approximative est utilisée pour trouver les demandes proches.",
       "Votre numéro de téléphone n’est partagé qu’après avoir accepté une demande, afin de coordonner le don.",
       "Vous contrôlez votre disponibilité — activez ou désactivez le mode donneur à tout moment.",
       "Vous pouvez supprimer votre compte et vos données à tout moment, directement dans l’application."
     ],
-    "link": "Lire notre politique de confidentialité complète →"
+    "link": "Lire notre politique de confidentialité complète"
   },
   "open": {
-    "heading": "Libre et open source, sous licence GPL-3.0",
-    "text": "Chaque ligne est publique — constatez vous-même comment la localisation et les coordonnées sont gérées, et aidez à améliorer Hayatuk.",
-    "ctaPrimary": "Voir sur GitHub",
-    "ctaSecondary": "Contribuer"
+    "heading": "L’application est open source, sous licence GPL-3.0",
+    "text": "Le code de l’application est public : vérifiez vous-même comment votre position est floutée avant de quitter votre téléphone, et aidez à améliorer Hayatuk.",
+    "ctaPrimary": "Voir sur GitHub"
   },
   "get": {
     "heading": "Soyez la bouée de sauvetage de quelqu’un.",
@@ -87,6 +99,6 @@
     "follow": "Suivez-nous",
     "contact": "Contact",
     "disclaimer": "Hayatuk est un outil communautaire qui aide les donneurs de sang et les personnes dans le besoin à se trouver et à se contacter. Il ne fournit aucun avis médical, diagnostic ou traitement, et ne remplace pas un avis médical professionnel ou des soins d’urgence. En cas d’urgence, contactez les services d’urgence locaux ou un hôpital directement.",
-    "copyright": "Hayatuk. Tous droits réservés."
+    "copyright": "Hayatuk"
   }
 }

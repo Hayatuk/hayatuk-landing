@@ -16,58 +16,70 @@
     "privacy": "Privacy"
   },
   "hero": {
-    "eyebrow": "Community blood donation",
     "title": "When <span class=\"accent\">every minute counts</span>, donors are near.",
     "lead": "Hayatuk connects blood donors with people who need blood nearby — quickly, simply, and privately.",
-    "chipOpen": "Free & open source · GPL-3.0",
-    "chipLangs": "English · Français · العربية",
-    "chipNoAds": "No ads, no trackers",
     "mapAlt": "Hayatuk map screen showing nearby blood requests",
     "notifTitle": "Blood request nearby",
-    "notifBody": "O− · 2 units · 1.2 km away"
-  },
-  "what": {
-    "eyebrow": "What it is",
-    "heading": "Your community, on call",
-    "intro": "Hayatuk (“your life”) is a free mobile app that brings blood donors and people in need together in their local community.",
-    "cards": [
-      { "title": "For donors", "text": "See active blood requests around you on a live map and respond to the ones you can help with." },
-      { "title": "For those in need", "text": "Post a request when you or a loved one needs blood, and reach willing donors nearby." },
-      { "title": "Matched by blood type", "text": "Notifications go to compatible donors close by, so the right people are reached fast." }
-    ]
+    "notifBody": "O− · 2 units · 1.2 km away",
+    "note": "Free and open source. No ads."
   },
   "how": {
-    "eyebrow": "How it works",
-    "heading": "From request to donation in a few simple steps",
-    "steps": [
-      { "title": "Discover nearby requests", "text": "Open the map to see blood requests around you, or get notified when your blood type is needed." },
-      { "title": "Accept a request", "text": "Choose a request you can help with. You and the requester then get each other’s contact details to coordinate." },
-      { "title": "Donate", "text": "Meet at the agreed location and donate. Mark it done in the app when finished." },
-      { "title": "Or ask for help", "text": "Need blood? Post a request and connect with willing donors near you." }
-    ]
+    "heading": "Your community, on call",
+    "intro": "Hayatuk (“your life”) is a free app that brings blood donors and people in need together in their local community.",
+    "give": {
+      "title": "If you can give",
+      "steps": [
+        {
+          "title": "See requests near you",
+          "text": "Open the map, or get a notification when your blood type is needed nearby."
+        },
+        {
+          "title": "Accept a request",
+          "text": "You and the requester then get each other’s contact details to arrange the donation."
+        },
+        {
+          "title": "Donate",
+          "text": "Meet at the agreed place and donate. Mark it done in the app."
+        }
+      ]
+    },
+    "need": {
+      "title": "If you need blood",
+      "steps": [
+        {
+          "title": "Post a request",
+          "text": "Choose the blood type, the units needed and a phone number. It takes seconds."
+        },
+        {
+          "title": "Nearby donors are alerted",
+          "text": "Only donors with a compatible blood type close to you get the alert."
+        },
+        {
+          "title": "A donor gets in touch",
+          "text": "When someone accepts, you both get each other’s contact details to arrange the donation."
+        }
+      ]
+    }
   },
   "quote": {
-    "text": "“No one should have to wait for blood when willing donors are nearby.”",
+    "text": "No one should have to wait for blood when willing donors are nearby.",
     "support": "Blood can’t be manufactured — it can only come from donors. Every donor who joins makes the network stronger, and brings someone’s loved one closer to the help they need."
   },
   "privacy": {
-    "eyebrow": "Privacy by design",
-    "heading": "Ask for help in seconds. Keep your privacy.",
-    "intro": "Pick a blood type, set the units needed, and reach nearby donors right away — sharing as little as possible.",
+    "heading": "Your exact location stays on your phone.",
+    "intro": "To find nearby requests, Hayatuk only uses an approximate area, about 1 km across. Your precise position is never sent.",
     "requestAlt": "Hayatuk request blood form with blood type, units and contact fields",
     "items": [
-      "Your exact location never leaves your device — only an approximate area is used to find nearby requests.",
       "Your phone number is shared only after you accept a request, so you can coordinate the donation.",
       "You control your availability — turn donor mode on or off anytime.",
       "You can delete your account and your data at any time, right from the app."
     ],
-    "link": "Read our full Privacy notice →"
+    "link": "Read our full Privacy notice"
   },
   "open": {
-    "heading": "Free and open source, under GPL-3.0",
-    "text": "Every line is public — see for yourself how location and contact details are handled, and help make Hayatuk better.",
-    "ctaPrimary": "View on GitHub",
-    "ctaSecondary": "Contribute"
+    "heading": "The app is open source, under GPL-3.0",
+    "text": "The app’s code is public: see for yourself how your location is blurred before it leaves your phone, and help make Hayatuk better.",
+    "ctaPrimary": "View on GitHub"
   },
   "get": {
     "heading": "Be someone’s lifeline.",
@@ -87,6 +99,6 @@
     "follow": "Follow us",
     "contact": "Contact",
     "disclaimer": "Hayatuk is a community tool that helps blood donors and people in need find and contact each other. It does not provide medical advice, diagnosis, or treatment, and is not a substitute for professional or emergency medical care. In an emergency, contact your local emergency services or a hospital directly.",
-    "copyright": "Hayatuk. All rights reserved."
+    "copyright": "Hayatuk"
   }
 }

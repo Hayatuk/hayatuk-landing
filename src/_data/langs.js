@@ -7,7 +7,7 @@ const ar = require("../i18n/ar.json");
 // `permalink` = where the file is written; `url` = the clean, root-relative
 // address used in links and hreflang (works from any page depth).
 module.exports = [
-  { code: "en", dir: "ltr", short: "EN", permalink: "index.html", url: "/", t: en },
-  { code: "fr", dir: "ltr", short: "FR", permalink: "fr/index.html", url: "/fr/", t: fr },
-  { code: "ar", dir: "rtl", short: "ع", permalink: "ar/index.html", url: "/ar/", t: ar },
+  { code: "en", dir: "ltr", name: "English", permalink: "index.html", url: "/", t: en },
+  { code: "fr", dir: "ltr", name: "Français", permalink: "fr/index.html", url: "/fr/", t: fr },
+  { code: "ar", dir: "rtl", name: "العربية", permalink: "ar/index.html", url: "/ar/", t: ar },
 ];
